@@ -1,0 +1,277 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root {
+    --dorado: #b99b70;
+    --cafe: #715b49;
+    --fondo: #f7f3ed;
+    --blanco: #fffdf9;
+}
+
+body {
+    background: var(--fondo);
+    font-family: 'Montserrat', sans-serif;
+    color: var(--cafe);
+}
+
+.invitacion {
+    width: 100%;
+    max-width: 650px;
+    margin: 30px auto;
+    background: var(--blanco);
+    box-shadow: 0 5px 30px #00000012;
+    text-align: center;
+    overflow: hidden;
+}
+
+/* PORTADA */
+
+.portada {
+    padding: 65px 30px 50px;
+    animation: aparecer 1.2s ease;
+}
+
+.etiqueta {
+    font-size: 11px;
+    letter-spacing: 5px;
+    color: var(--dorado);
+}
+
+h1 {
+    font-family: 'Great Vibes', cursive;
+    font-size: 85px;
+    font-weight: normal;
+    margin: 25px 0;
+    color: var(--cafe);
+}
+
+h1 span {
+    color: var(--dorado);
+}
+
+.frase {
+    max-width: 400px;
+    margin: 0 auto 30px;
+    line-height: 1.8;
+    font-size: 14px;
+}
+
+.foto-contenedor {
+    width: 100%;
+    height: 380px;
+    overflow: hidden;
+    border: 7px solid white;
+    outline: 1px solid var(--dorado);
+}
+
+.foto-contenedor img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.fecha-portada {
+    margin: 30px 0;
+    letter-spacing: 5px;
+    color: var(--dorado);
+    font-size: 14px;
+}
+
+.boton-musica {
+    border: 1px solid var(--dorado);
+    background: transparent;
+    padding: 12px 25px;
+    color: var(--cafe);
+    border-radius: 30px;
+    cursor: pointer;
+    transition: .3s;
+}
+
+.boton-musica:hover {
+    background: var(--dorado);
+    color: white;
+}
+
+/* MENSAJE */
+
+.mensaje {
+    background: var(--fondo);
+    padding: 65px 40px;
+    line-height: 2;
+}
+
+.mensaje h2,
+.evento h2,
+.ubicacion h2,
+.confirmacion h2 {
+    font-family: 'Great Vibes', cursive;
+    font-size: 48px;
+    font-weight: normal;
+    margin-bottom: 20px;
+}
+
+.decoracion,
+footer span {
+    color: var(--dorado);
+    font-size: 30px;
+    margin-bottom: 15px;
+}
+
+.nombres {
+    font-family: 'Great Vibes', cursive;
+    font-size: 35px;
+    margin-top: 25px;
+}
+
+/* EVENTO */
+
+.evento {
+    padding: 65px 20px;
+}
+
+.fecha-evento {
+    font-weight: 500;
+    margin-bottom: 12px;
+}
+
+.contador {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    margin-top: 35px;
+    flex-wrap: wrap;
+}
+
+.tiempo {
+    background: var(--fondo);
+    padding: 20px 15px;
+    min-width: 90px;
+    border-radius: 5px;
+}
+
+.tiempo span {
+    display: block;
+    font-size: 30px;
+    color: var(--dorado);
+}
+
+.tiempo small {
+    font-size: 10px;
+    letter-spacing: 2px;
+}
+
+/* UBICACIÓN */
+
+.ubicacion {
+    padding: 65px 20px;
+    background: var(--fondo);
+}
+
+.lugar {
+    font-weight: 500;
+    margin-bottom: 10px;
+}
+
+.boton {
+    display: inline-block;
+    text-decoration: none;
+    background: var(--dorado);
+    color: white;
+    padding: 15px 25px;
+    border-radius: 30px;
+    margin-top: 25px;
+    transition: .3s;
+    font-size: 13px;
+}
+
+.boton:hover {
+    background: var(--cafe);
+    transform: translateY(-3px);
+}
+
+/* CONFIRMACIÓN */
+
+.confirmacion {
+    padding: 65px 30px;
+    line-height: 1.8;
+}
+
+.boton-whatsapp {
+    background: #557d5c;
+}
+
+.boton-whatsapp:hover {
+    background: #365d3c;
+}
+
+/* FOOTER */
+
+footer {
+    padding: 45px 20px;
+    background: var(--fondo);
+}
+
+footer h2 {
+    font-family: 'Great Vibes', cursive;
+    font-size: 55px;
+    font-weight: normal;
+    margin: 10px;
+}
+
+footer p {
+    font-size: 13px;
+    letter-spacing: 2px;
+}
+
+/* ANIMACIONES */
+
+@keyframes aparecer {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 480px) {
+
+    .invitacion {
+        margin: 0 auto;
+    }
+
+    .portada {
+        padding: 45px 20px;
+    }
+
+    h1 {
+        font-size: 65px;
+    }
+
+    .foto-contenedor {
+        height: 300px;
+    }
+
+    .mensaje {
+        padding: 50px 25px;
+    }
+
+    .tiempo {
+        min-width: 75px;
+        padding: 15px 10px;
+    }
+
+    .tiempo span {
+        font-size: 25px;
+    }
+
+}
