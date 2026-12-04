@@ -275,3 +275,14 @@ footer p {
     }
 
 }
+
+.arras {
+    margin: 0 auto;
+
+    img {
+        width: 100%;
+        max-width: 300px;
+        display: block;
+        margin: 0 auto 20px;
+    }
+}
